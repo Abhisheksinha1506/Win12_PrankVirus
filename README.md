@@ -1,5 +1,8 @@
 # Win12 Prank Virus (VBScript)
 
+
+![Win12_PrankVirus Architecture](docs/architecture.svg)
+
 ## Overview
 This repository contains a simple **VBScript** file designed to be a harmless "prank virus." It simulates the installation of a fictional "Windows 12" operating system, mimicking a system crash/hack, and then displays a fake "Formatting all drives" sequence in the command prompt before initiating a system restart.
 
