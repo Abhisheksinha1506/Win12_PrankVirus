@@ -1,29 +1,5 @@
 # Win12 Prank Virus (VBScript)
 
-![Win12_PrankVirus Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (VBScript)"]
-        UI["Root Entry"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["docs"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No automated test suite detected"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
-
 ## Overview
 This repository contains a simple **VBScript** file designed to be a harmless "prank virus." It simulates the installation of a fictional "Windows 12" operating system, mimicking a system crash/hack, and then displays a fake "Formatting all drives" sequence in the command prompt before initiating a system restart.
 
